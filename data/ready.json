@@ -102,6 +102,10 @@
     {
       "name": "Tenderly",
       "url": "https://tenderly.co/"
+    },
+    {
+      "name": "Validation Cloud",
+      "url": "https://docs.validationcloud.io/nodeapi/ethereum/overview#fast-confirmation-rule"
     }
   ],
   "proof": [
