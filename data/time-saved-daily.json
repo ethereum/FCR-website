@@ -1,5 +1,5 @@
 {
- "checkedOn": "2026-12-12",
+ "checkedOn": "2026-12-13",
  "integrations": {
   "gnosis": {
    "amb": [
@@ -99,7 +99,8 @@
     {"date":"2026-12-09","fcr":{"transfers":81,"savedSeconds":74719,"slowerThanFloor":0,"medianSeconds":24,"medianFloorSeconds":936}},
     {"date":"2026-12-10","fcr":{"transfers":49,"savedSeconds":44349,"slowerThanFloor":0,"medianSeconds":26,"medianFloorSeconds":900}},
     {"date":"2026-12-11","fcr":{"transfers":49,"savedSeconds":45592,"slowerThanFloor":0,"medianSeconds":23,"medianFloorSeconds":948}},
-    {"date":"2026-12-12","fcr":{"transfers":2,"savedSeconds":1781,"slowerThanFloor":0,"medianSeconds":22,"medianFloorSeconds":912}}
+    {"date":"2026-12-12","fcr":{"transfers":23,"savedSeconds":21420,"slowerThanFloor":0,"medianSeconds":25,"medianFloorSeconds":960}},
+    {"date":"2026-12-13","fcr":{"transfers":6,"savedSeconds":5276,"slowerThanFloor":0,"medianSeconds":26,"medianFloorSeconds":870}}
    ],
    "xdai": [
     {"date":"2026-09-07","check":{"transfers":3,"beatFloor":0,"minAboveFloorSeconds":17,"medianAboveFloorSeconds":20}},
@@ -198,12 +199,12 @@
     {"date":"2026-12-09","fcr":{"transfers":12,"savedSeconds":10987,"slowerThanFloor":0,"medianSeconds":24,"medianFloorSeconds":942}},
     {"date":"2026-12-10","fcr":{"transfers":7,"savedSeconds":6260,"slowerThanFloor":0,"medianSeconds":24,"medianFloorSeconds":876}},
     {"date":"2026-12-11","fcr":{"transfers":8,"savedSeconds":7618,"slowerThanFloor":0,"medianSeconds":27,"medianFloorSeconds":960}},
-    {"date":"2026-12-12","fcr":{"transfers":1,"savedSeconds":841,"slowerThanFloor":0,"medianSeconds":23,"medianFloorSeconds":864}}
+    {"date":"2026-12-12","fcr":{"transfers":8,"savedSeconds":7386,"slowerThanFloor":0,"medianSeconds":23,"medianFloorSeconds":930}},
+    {"date":"2026-12-13","fcr":{"transfers":2,"savedSeconds":2094,"slowerThanFloor":0,"medianSeconds":27,"medianFloorSeconds":1074}}
    ]
   },
   "base": {
    "deposits": [
-    {"date":"2026-11-12","check":{"transfers":757,"beatFloor":0,"minAboveFloorSeconds":1,"medianAboveFloorSeconds":5}},
     {"date":"2026-11-13","check":{"transfers":646,"beatFloor":0,"minAboveFloorSeconds":1,"medianAboveFloorSeconds":5}},
     {"date":"2026-11-14","check":{"transfers":624,"beatFloor":0,"minAboveFloorSeconds":2,"medianAboveFloorSeconds":5}},
     {"date":"2026-11-15","check":{"transfers":481,"beatFloor":0,"minAboveFloorSeconds":2,"medianAboveFloorSeconds":5}},
@@ -233,7 +234,8 @@
     {"date":"2026-12-09","check":{"transfers":430,"beatFloor":0,"minAboveFloorSeconds":2,"medianAboveFloorSeconds":5}},
     {"date":"2026-12-10","check":{"transfers":481,"beatFloor":0,"minAboveFloorSeconds":2,"medianAboveFloorSeconds":5}},
     {"date":"2026-12-11","check":{"transfers":411,"beatFloor":0,"minAboveFloorSeconds":1,"medianAboveFloorSeconds":5}},
-    {"date":"2026-12-12","check":{"transfers":80,"beatFloor":0,"minAboveFloorSeconds":2,"medianAboveFloorSeconds":5}}
+    {"date":"2026-12-12","check":{"transfers":404,"beatFloor":0,"minAboveFloorSeconds":2,"medianAboveFloorSeconds":5}},
+    {"date":"2026-12-13","check":{"transfers":76,"beatFloor":0,"minAboveFloorSeconds":2,"medianAboveFloorSeconds":5}}
    ]
   }
  }
