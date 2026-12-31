@@ -143,7 +143,7 @@ If any of these fail, `safe` stays where it is. This is the common case on a slo
 
 **Every slot, on the block already confirmed.** `safe` resets to the finalized block if the confirmed block is no longer on the node's canonical chain, or is older than the previous epoch. The first of these means the node has already seen a reorg of a block it confirmed: the check reports it, it doesn't prevent it.
 
-**At the start of each epoch.** FCR re-checks the confirmed chain from the latest justified checkpoint it has seen, using the previous epoch's validator balances. If that chain no longer passes, `safe` resets to the finalized block. Because of this re-check, FCR only needs the network to have been synchronous since the start of the previous slot, not since the node started. At the start of an epoch FCR can also restart from the newly justified checkpoint, if that is more recent than its confirmed block.
+**At the start of each epoch.** FCR re-checks the confirmed chain from the latest justified checkpoint it has seen, using the previous epoch's validator balances. If that chain no longer passes, `safe` resets to the finalized block. Because of this re-check, FCR only needs the network to have been synchronous since shortly before the previous epoch began (from the last slot of the epoch before it), not since the node started. At the start of an epoch FCR can also restart from the newly justified checkpoint, if that is more recent than its confirmed block.
 
 **After a node restart,** confirmation starts again from the finalized block, unless the client restores the block it had confirmed before (the spec allows this only if the network has been synchronous for at least three epochs since the node went offline).
 
